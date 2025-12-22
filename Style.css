@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.quizBox {
+  background: #3b2c1e;
+  border-radius: 12px;
+  max-width: 550px;
+  width: 100%;
+  padding: 1.5rem;
+  color: #e2e8f0;
+  box-shadow: 10px 0 20px rgba(0, 153, 255, 0.3);
+}
+
+.page {
+  display: none;
+  text-align: center;
+}
+
+.active {
+  display: block;
+}
+
+#introPage h1 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+  color: #38bdf8;
+}
+
+#introPage p {
+  font-size: 1rem;
+  margin-bottom: 25px;
+}
+
+#quizQuestion {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.statsRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+.optionWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.ansBtn {
+  background: #334155;
+  border: 2px solid transparent;
+  color: #e2e8f0;
+  padding: 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.25s;
+  font-size: 0.95rem;
+}
+
+.ansBtn:hover {
+  background: #3b4a63;
+  border-color: #38bdf8;
+}
+
+.ansBtn.right {
+  background: #0d9488;
+  color: #ffffff;
+  border-color: #2dd4bf;
+}
+
+.ansBtn.wrong {
+  background: #be123c;
+  color: #ffffff;
+  border-color: #f43f5e;
+}
+
+.trackBar {
+  height: 8px;
+  background: #334155;
+  border-radius: 6px;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+.tracker {
+  height: 100%;
+  background: #38bdf8;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+#finishPage h1 {
+  color: #38bdf8;
+  margin-bottom: 20px;
+}
+
+.scoreBox {
+  background: #334155;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+#summaryMsg {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #2dd4bf;
+}
+
+button {
+  background: #38bdf8;
+  border: none;
+  color: #0f172a;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border-radius: 8px;
+  margin-top: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+button:hover {
+  background: #0ea5e9;
+  color: #ffffff;
+}
+
+
+@media (max-width: 450px) {
+  #quizQuestion {
+    font-size: 1.2rem;
+  }
+
+  .ansBtn {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  .quizBox {
+    padding: 1.1rem;
+  }
+}
